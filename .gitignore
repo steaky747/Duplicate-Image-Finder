@@ -1,0 +1,28 @@
+# [.NET / Visual Studio]
+bin/
+obj/
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+.library/
+
+# [Python]
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+env/
+venv/
+
+# [Project Specific]
+logs/
+*.log
+integration_test/
+test_images/
+find_result.txt
+
+# [OS]
+.DS_Store
+Thumbs.db
